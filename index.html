@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#160b24">
+  <title>A Little Surprise for You</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <div class="sparkles" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span><span>✦</span><span>♡</span></div>
+  <main class="welcome page-wrap">
+    <div class="welcome-copy">
+      <div class="eyebrow">A little surprise is waiting</div>
+      <h1>For someone<br><em>beautifully special.</em></h1>
+      <p>Some days deserve more than a message. This little corner of the internet was made to celebrate you, your
+        smile, and all the memories that make life brighter.</p>
+      <button class="btn" id="revealBtn">Open your surprise <span>✧</span></button>
+      <a class="skip-link" href="birthday-main.html">Skip to the celebration →</a>
+    </div>
+    <aside class="booth glass" aria-label="A rotating photo booth">
+      <div class="booth-top"><span class="booth-light"></span><span>THE MEMORY BOOTH</span><span
+          class="booth-light"></span></div>
+      <div class="booth-frame"><img id="boothPhoto" src="p1.jpg" alt="A special memory"></div>
+      <div class="booth-caption" id="boothCaption">A little moment, kept forever ♡</div>
+      <div class="booth-controls"><button id="boothPrev" aria-label="Previous photo">‹</button><span id="boothCount">01
+          / @</span><button id="boothNext" aria-label="Next photo">›</button></div>
+    </aside>
+  </main>
+  <div class="reveal-overlay" id="revealOverlay" hidden>
+    <div class="reveal-card glass">
+      <div class="eyebrow">A message just for you</div>
+      <div class="big-heart">♡</div>
+      <h2>Today is your day, Rupsa!</h2>
+      <p>Get ready for a little journey filled with wishes, memories, and surprises.</p><a class="btn"
+        href="birthday-main.html">Let's celebrate <span>→</span></a><button class="close-reveal" id="closeReveal">Maybe
+        in a moment</button>
+    </div>
+  </div>
+  <script src="index.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#160b24">
+    <title>Make a Wish, Rupsa!</title>
+    <link rel="stylesheet" href="cake.css">
+</head>
+
+<body>
+    <header class="cake-header page-wrap"><a href="birthday-main.html">← Back to celebration</a><span>CHAPTER 03 · MAKE
+            A WISH</span></header>
+    <main class="cake-layout page-wrap">
+        <section class="cake-copy">
+            <div class="eyebrow">One candle. A thousand wishes.</div>
+            <h1>Time to make<br><em>a wish.</em></h1>
+            <p>Take a breath, close your eyes, and make a wish from the heart. When you're ready, tap the flame to blow
+                out the candle.</p>
+            <p class="hint" id="cakeHint">♡ Tap the candle flame to begin</p>
+        </section>
+        <section class="cake-stage glass" aria-label="Interactive birthday cake">
+            <div class="cake-glow"></div>
+            <div class="cake-scene">
+                <div class="flame" id="flame" role="button" tabindex="0" aria-label="Blow out the candle"><span></span>
+                </div>
+                <div class="candle"><i></i></div>
+                <div class="cake cake-top"></div>
+                <div class="cake cake-mid"></div>
+                <div class="cake cake-base"></div>
+                <div class="plate"></div>
+            </div>
+            <div class="cake-message" id="cakeMessage" aria-live="polite">Make your wish, Rupsa ✨</div>
+            <div class="cake-actions"><button class="btn" id="relightBtn">Light it again</button><a class="btn ghost"
+                    id="finalBtn" href="Final.html" hidden>See your final surprise →</a></div>
+        </section>
+    </main>
+    <section class="booth-section page-wrap">
+        <div class="section-title">
+            <div class="eyebrow">A few moments to smile about</div>
+            <h2>Little snapshots ♡</h2>
+            <p>A tiny photo booth — one memory at a time.</p>
+        </div>
+        <div class="mini-booth glass"><button id="miniPrev" aria-label="Previous photo">‹</button>
+            <div class="mini-frame"><img id="miniPhoto" src="p3.webp" alt="Birthday memory"><span
+                    id="miniCaption">Memory 01</span></div><button id="miniNext" aria-label="Next photo">›</button>
+        </div>
+    </section>
+    <script src="cake.js" defer></script>
+</body>
+
+</html>

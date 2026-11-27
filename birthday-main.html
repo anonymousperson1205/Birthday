@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#160b24">
+    <title>Happy Birthday, Rupsa</title>
+    <link rel="stylesheet" href="birthday-main.css">
+</head>
+
+<body>
+    <canvas id="stars" aria-hidden="true"></canvas><canvas id="fireworks" aria-hidden="true"></canvas>
+    <div class="petals" aria-hidden="true" id="petals"></div>
+    <header class="topbar page-wrap"><a href="index.html">← The beginning</a><span>CHAPTER 02 · THE CELEBRATION</span>
+    </header>
+    <main class="celebration page-wrap">
+        <div class="hero-message">
+            <div class="eyebrow">A whole universe is celebrating you</div>
+            <h1>Happy Birthday,<br><span>Rupsa!</span></h1>
+            <p>May your day sparkle with laughter, your heart feel full, and the year ahead bring more beautiful moments
+                than you can count.</p>
+            <div class="hero-actions"><button class="btn" id="fireworkBtn">Light up the sky ✨</button><a
+                    class="btn ghost" href="cake.html">Continue to the cake →</a></div>
+        </div>
+        <aside class="memory-window glass">
+            <div class="window-label"><span class="live-dot"></span> A MEMORY, JUST FOR YOU</div>
+            <div class="slide-frame"><img id="memorySlide" src="p2.jpeg" alt="Birthday memory"></div>
+            <div class="slide-footer"><span id="slideCaption">A favourite little moment</span>
+                <div class="slide-controls"><button id="slidePrev" aria-label="Previous memory">‹</button><span
+                        id="slideNumber">01 / @</span><button id="slideNext" aria-label="Next memory">›</button></div>
+            </div>
+            <div class="progress"><span id="slideProgress"></span></div>
+        </aside>
+    </main>
+    <div class="bottom-note">Make a wish. The sky is listening. <span>♡</span></div>
+    <script src="birthday-main.js" defer></script>
+</body>
+
+</html>
